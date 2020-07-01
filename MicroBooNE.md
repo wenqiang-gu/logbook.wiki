@@ -16,6 +16,22 @@ $ waf-tools/configure-for-ups <directory to install>
 $ waf-tools/waf --notests -p install
 ```
 
+### How to setup WireCell Prototype environment?
+```
+export WCP_INSTALL=/uboone/app/users/wgu/wire-cell-prototype/install
+export PATH=${WCP_INSTALL}/bin:$PATH
+export LD_LIBRARY_PATH=${WCP_INSTALL}/lib:${WCP_INSTALL}/lib64:$LD_LIBRARY_PATH
+export PYTHONPATH=${WCP_INSTALL}/lib:${WCP_INSTALL}/lib64:$PYTHONPATH
+```
+Change your $WCP_INSTALL accordingly.
+
+### How to convert nue selection file to bee dispalay?
+See [Here](https://github.com/BNLIF/wire-cell/blob/master/bee/readme)
+```
+python dump_json.py nue_selection_file.root flash cluster deadarea simple charge
+./upload-to-bee.sh to_upload.zip
+```
+
 ### How to use the ported WireCell particle flow?
 You can find the port module here 
 /uboone/app/users/hanyuwei/v08_00_00_40/srcs/ubreco/ubreco/WcpPortedReco/ProducePort/WireCellPF_module.cc
