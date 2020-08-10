@@ -3,3 +3,9 @@ First, update `pdsp/wcls-sim-drift-simchannel.jsonnet` to read the correct label
 ```
 depos: wcls.input.depos(name='', art_tag='plopper:bogus'),
 ```
+
+### How to match the recob::Hit with the true info?
+
+MCBacktracker::HitToTrackIDEs()
+
+See example in protoduneana/sigprocana_module.cc
