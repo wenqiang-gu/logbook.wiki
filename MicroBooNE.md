@@ -32,6 +32,13 @@ python dump_json.py nue_selection_file.root flash cluster deadarea simple charge
 ./upload-to-bee.sh to_upload.zip
 ```
 
+### How to get POT for BNB and EXT BNB data?
+```
+/uboone/app/users/zarko/getDataInfo.py -v2 --run-subrun-list runsubrun_list.txt
+```
+For BNB, "tor875" indicates the POT. "E1DCNT" indicates the trigger number.
+For EXT BNB, "EXT" indicates the trigger number, one should scale with BNB's "E1DCNT" to get the corresponding POT.
+
 ### How to use the ported WireCell particle flow?
 You can find the port module here 
 /uboone/app/users/hanyuwei/v08_00_00_40/srcs/ubreco/ubreco/WcpPortedReco/ProducePort/WireCellPF_module.cc
