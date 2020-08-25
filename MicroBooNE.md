@@ -57,3 +57,20 @@ Two independent logic chains:
 if not cosmic —> numuCC? —> NC (if not numuCC)
 if not cosmic —> nueCC?
 ```
+### How to run reco 1.5 based on the reco 2 file?
+Motivation: People may want to re-run the imaging application.
+checkout the example in microboone/reco1.5
+
+`reco1_WCPport_slimmed_overlay.xml` is the project xml
+
+`endscript_OverlayWCP_omnibus.sh` does the real production work
+
+`run_celltreeub_overlay_port_prod.fcl` is different from the default one. 
+We want to drop the `PortRedux` after this fhicl, e.g., 
+```
+source.inputCommands: [ "keep *_*_*_*", "drop *_*_*_PortRedux" ]
+```
+
+`run_slimmed_port_overlay.fcl` is previously generated automatically in `reco1_WCPport_slimmed_overlay.xml`
+The reason we want to keep copy here is that we want to change the process name. Although `PortRedux` has been
+dropped in the previous stage, the name process name is not allowed.
