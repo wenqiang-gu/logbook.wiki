@@ -74,3 +74,11 @@ source.inputCommands: [ "keep *_*_*_*", "drop *_*_*_PortRedux" ]
 `run_slimmed_port_overlay.fcl` is previously generated automatically in `reco1_WCPport_slimmed_overlay.xml`
 The reason we want to keep copy here is that we want to change the process name. Although `PortRedux` has been
 dropped in the previous stage, the name process name is not allowed.
+
+### How to run reco 2 with private reco 1.5?
+The difference between a private reco 1.5 and the official reco 1.5 is that the latter has a definition name in samweb and 
+one can set the `celltree_dataset` through the xml.
+
+If one wants to run his/her own celltree (reco 1.5), this section provides a solution. That is to provide a celltree filelist which shares the same order of parent files in the other reco1.5 artROOT filelist.
+
+See examples in `microboone/reco2`
