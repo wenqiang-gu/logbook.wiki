@@ -84,4 +84,6 @@ If one wants to run his/her own celltree (reco 1.5), this section provides a sol
 See examples in `microboone/reco2`
 
 ### How to convert nue*root file to a BEE link?
+```
 python dump_json_parallel.py nue*root simple charge deblob vtx mc
+```
