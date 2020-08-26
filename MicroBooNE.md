@@ -82,3 +82,6 @@ one can set the `celltree_dataset` through the xml.
 If one wants to run his/her own celltree (reco 1.5), this section provides a solution. That is to provide a celltree filelist which shares the same order of parent files in the other reco1.5 artROOT filelist.
 
 See examples in `microboone/reco2`
+
+### How to convert nue*root file to a BEE link?
+python dump_json_parallel.py nue*root simple charge deblob vtx mc
