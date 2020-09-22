@@ -3,11 +3,21 @@
 $ cd /uboone/app/users/<user name>
 $ git clone https://github.com/BNLIF/wire-cell.git wire-cell-prototype
 $ cd wire-cell-prototype
+
+# master version
 $ ./switch-git-urls
 $ git submodule init
 $ git submodule update
 $ git submodule foreach git checkout master
 or $ git submodule foreach git pull
+# tagged version
+$ git clone https://github.com/BNLIF/wire-cell.git v00_14_05
+$ git tag -l
+$ git checkout -b v00_14_05 v00_14_05
+$ git log  | less # check the commit
+$ git submodule init
+$ git submodule update
+
 
 $ source /cvmfs/uboone.opensciencegrid.org/products/setup_uboone.sh
 $ setup uboonecode v08_00_00_40 -q e17:prof
